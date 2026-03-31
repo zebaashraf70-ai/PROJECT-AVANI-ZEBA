@@ -1,0 +1,7 @@
+{
+  "name": "Smart Yathra",
+  "description": "making keralas yathra smart,safe and simple",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
